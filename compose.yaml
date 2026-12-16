@@ -1,0 +1,10 @@
+services:
+  root_finding:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    command: ["python", "main_calcul.py"]
+
